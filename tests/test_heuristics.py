@@ -73,3 +73,36 @@ def test_exe_hijack():
 def test_first_executable():
     assert ar.first_executable('"C:\\a b\\c.exe" -x') == "C:\\a b\\c.exe"
     assert ar.first_executable(r"C:\x\y.exe /s") == r"C:\x\y.exe"
+
+
+# ---- regression tests from the Windows 11 24H2 x64 image (13Cubed challenge) ----
+def test_win11_default_vmapplet_not_flagged():
+    # Windows 10/11 default value; was a false HIGH before v1.1
+    assert f("Winlogon", "VMApplet", "SystemPropertiesPerformance.exe /pagefile") == []
+    assert f("Winlogon", "VMApplet", r"C:\Windows\System32\SystemPropertiesPerformance.exe /pagefile") == []
+    assert "WINLOGON_TAMPER" in f("Winlogon", "VMApplet", r"C:\Users\Public\SystemPropertiesPerformance.exe /pagefile")
+    assert "WINLOGON_TAMPER" in f("Winlogon", "VMApplet", "evil.exe")
+
+
+def test_win11_onedrive_run_key_is_info_but_lookalike_is_flagged():
+    ok = r'"C:\Users\Robert Paulson\AppData\Local\Microsoft\OneDrive\OneDrive.exe" /background'
+    assert f("Run", "OneDrive", ok) == []
+    bad = r'"C:\Users\Robert Paulson\AppData\Local\Microsoft\OneDrive\x\OneDrive.exe" /background'
+    assert "TEMP_PATH" in f("Run", "OneDrive", bad)
+    assert "TEMP_PATH" in f("Run", "OneDrive", r"C:\Users\a\AppData\Roaming\OneDrive.exe")
+    assert "TEMP_PATH+SCRIPT" in f("Run", "OneDrive", r"C:\Users\a\AppData\Local\Microsoft\OneDrive\OneDrive.exe.bat")
+
+
+def test_win11_default_entries_are_info():
+    assert ar.score(f("Run", "SecurityHealth", r"%windir%\system32\SecurityHealthSystray.exe")) == "INFO"
+    assert ar.score(f("Run", "VMware User Process",
+                      r'"C:\Program Files\VMware\VMware Tools\vmtoolsd.exe" -n vmusr')) == "INFO"
+    assert f("Winlogon", "Userinit", "C:\\WINDOWS\\system32\\userinit.exe,") == []
+    assert f("NetshHelper", "rpc", "rpcnsh.dll") == []
+    svc = f("Service", "BITS", r"%SystemRoot%\System32\svchost.exe -k netsvcs -p  [ServiceDll=%SystemRoot%\System32\qmgr.dll]",
+            r"Start=2 ServiceDll=%SystemRoot%\System32\qmgr.dll")
+    assert svc == []
+
+
+def test_appcertdlls_is_high():
+    assert ar.score(f("AppCertDLLs", "x", r"C:\Windows\System32\evil.dll")) == "HIGH"
