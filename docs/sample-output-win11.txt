@@ -1,0 +1,93 @@
+# vol -q -p plugins -f memory.dmp autoruns.Autoruns   (image: 13Cubed Windows memory challenge, Windows 11 24H2 build 26100 x64, captured 2025-03-07)
+# 283 rows: 0 HIGH, 0 MEDIUM, 283 INFO (clean machine). Columns: Score | Category | ATT&CK | Key | Name | Data | Running PIDs
+# Showing every non-service/driver row plus the first 12 services; full run takes ~6.5 min on a 4 GB dump.
+
+INFO | ActiveSetup | T1547.014 | Wow6432Node\Microsoft\Active Setup\Installed Components\{89B4C1CD-B018-4511-B0A1-5476DBF70820} | {89B4C1CD-B018-4511-B0A1-5476DBF70820} | C:\Windows\SysWOW64\Rundll32.exe C:\Windows\SysWOW64\mscories.dll,Install | 
+INFO | AppInit_DLLs | T1546.010 | Microsoft\Windows NT\CurrentVersion\Windows | AppInit_DLLs |  | 
+INFO | AppInit_DLLs | T1546.010 | Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows | AppInit_DLLs |  | 
+INFO | BHO | T1176 | Microsoft\Windows\CurrentVersion\Explorer\Browser Helper Objects\{1FD49718-1D00-4B19-AF5F-070AF6D5D54C} | {1FD49718-1D00-4B19-AF5F-070AF6D5D54C} | C:\Program Files (x86)\Microsoft\Edge\Application\134.0.3124.51\BHO\ie_to_edge_bho_64.dll | 
+INFO | BHO | T1176 | Wow6432Node\Microsoft\Windows\CurrentVersion\Explorer\Browser Helper Objects\{1FD49718-1D00-4B19-AF5F-070AF6D5D54C} | {1FD49718-1D00-4B19-AF5F-070AF6D5D54C} | C:\Program Files (x86)\Microsoft\Edge\Application\134.0.3124.51\BHO\ie_to_edge_bho_64.dll | 
+INFO | Drivers32 | T1546 | Microsoft\Windows NT\CurrentVersion\Drivers32 | aux | wdmaud.drv | 
+INFO | Drivers32 | T1546 | Microsoft\Windows NT\CurrentVersion\Drivers32 | aux1 | wdmaud.drv | 
+INFO | Drivers32 | T1546 | Microsoft\Windows NT\CurrentVersion\Drivers32 | midi | wdmaud.drv | 
+INFO | Drivers32 | T1546 | Microsoft\Windows NT\CurrentVersion\Drivers32 | midi1 | wdmaud.drv | 
+INFO | Drivers32 | T1546 | Microsoft\Windows NT\CurrentVersion\Drivers32 | midimapper | midimap.dll | 
+INFO | Drivers32 | T1546 | Microsoft\Windows NT\CurrentVersion\Drivers32 | mixer | wdmaud.drv | 
+INFO | Drivers32 | T1546 | Microsoft\Windows NT\CurrentVersion\Drivers32 | mixer1 | wdmaud.drv | 
+INFO | Drivers32 | T1546 | Microsoft\Windows NT\CurrentVersion\Drivers32 | msacm.imaadpcm | imaadp32.acm | 
+INFO | Drivers32 | T1546 | Microsoft\Windows NT\CurrentVersion\Drivers32 | msacm.l3acm | C:\Windows\System32\l3codeca.acm | 
+INFO | Drivers32 | T1546 | Microsoft\Windows NT\CurrentVersion\Drivers32 | msacm.msadpcm | msadp32.acm | 
+INFO | Drivers32 | T1546 | Microsoft\Windows NT\CurrentVersion\Drivers32 | msacm.msg711 | msg711.acm | 
+INFO | Drivers32 | T1546 | Microsoft\Windows NT\CurrentVersion\Drivers32 | msacm.msgsm610 | msgsm32.acm | 
+INFO | Drivers32 | T1546 | Microsoft\Windows NT\CurrentVersion\Drivers32 | vidc.i420 | iyuv_32.dll | 
+INFO | Drivers32 | T1546 | Microsoft\Windows NT\CurrentVersion\Drivers32 | vidc.iyuv | iyuv_32.dll | 
+INFO | Drivers32 | T1546 | Microsoft\Windows NT\CurrentVersion\Drivers32 | vidc.mrle | msrle32.dll | 
+INFO | Drivers32 | T1546 | Microsoft\Windows NT\CurrentVersion\Drivers32 | vidc.msvc | msvidc32.dll | 
+INFO | Drivers32 | T1546 | Microsoft\Windows NT\CurrentVersion\Drivers32 | vidc.uyvy | msyuv.dll | 
+INFO | Drivers32 | T1546 | Microsoft\Windows NT\CurrentVersion\Drivers32 | vidc.yuy2 | msyuv.dll | 
+INFO | Drivers32 | T1546 | Microsoft\Windows NT\CurrentVersion\Drivers32 | vidc.yvu9 | tsbyuv.dll | 
+INFO | Drivers32 | T1546 | Microsoft\Windows NT\CurrentVersion\Drivers32 | vidc.yvyu | msyuv.dll | 
+INFO | Drivers32 | T1546 | Microsoft\Windows NT\CurrentVersion\Drivers32 | wave | wdmaud.drv | 
+INFO | Drivers32 | T1546 | Microsoft\Windows NT\CurrentVersion\Drivers32 | wave1 | wdmaud.drv | 
+INFO | Drivers32 | T1546 | Microsoft\Windows NT\CurrentVersion\Drivers32 | wavemapper | msacm32.drv | 
+INFO | Drivers32 | T1546 | Wow6432Node\Microsoft\Windows NT\CurrentVersion\Drivers32 | aux | wdmaud.drv | 
+INFO | Drivers32 | T1546 | Wow6432Node\Microsoft\Windows NT\CurrentVersion\Drivers32 | aux1 | wdmaud.drv | 
+INFO | Drivers32 | T1546 | Wow6432Node\Microsoft\Windows NT\CurrentVersion\Drivers32 | midi | wdmaud.drv | 
+INFO | Drivers32 | T1546 | Wow6432Node\Microsoft\Windows NT\CurrentVersion\Drivers32 | midi1 | wdmaud.drv | 
+INFO | Drivers32 | T1546 | Wow6432Node\Microsoft\Windows NT\CurrentVersion\Drivers32 | midimapper | midimap.dll | 
+INFO | Drivers32 | T1546 | Wow6432Node\Microsoft\Windows NT\CurrentVersion\Drivers32 | mixer | wdmaud.drv | 
+INFO | Drivers32 | T1546 | Wow6432Node\Microsoft\Windows NT\CurrentVersion\Drivers32 | mixer1 | wdmaud.drv | 
+INFO | Drivers32 | T1546 | Wow6432Node\Microsoft\Windows NT\CurrentVersion\Drivers32 | msacm.imaadpcm | imaadp32.acm | 
+INFO | Drivers32 | T1546 | Wow6432Node\Microsoft\Windows NT\CurrentVersion\Drivers32 | msacm.msadpcm | msadp32.acm | 
+INFO | Drivers32 | T1546 | Wow6432Node\Microsoft\Windows NT\CurrentVersion\Drivers32 | msacm.msg711 | msg711.acm | 
+INFO | Drivers32 | T1546 | Wow6432Node\Microsoft\Windows NT\CurrentVersion\Drivers32 | wave1 | wdmaud.drv | 
+INFO | ExeHijack | T1546.001 | Classes\batfile\shell\open\command | (Default) | "%1" %* | 
+INFO | ExeHijack | T1546.001 | Classes\cmdfile\shell\open\command | (Default) | "%1" %* | 
+INFO | ExeHijack | T1546.001 | Classes\comfile\shell\open\command | (Default) | "%1" %* | 
+INFO | ExeHijack | T1546.001 | Classes\exefile\shell\open\command | (Default) | "%1" %* | 
+INFO | NetshHelper | T1546.007 | Microsoft\NetSh | 2 | ifmon.dll | 
+INFO | NetshHelper | T1546.007 | Microsoft\NetSh | 4 | rasmontr.dll | 
+INFO | NetshHelper | T1546.007 | Microsoft\NetSh | WcnNetsh | WcnNetsh.dll | 
+INFO | NetshHelper | T1546.007 | Microsoft\NetSh | authfwcfg | authfwcfg.dll | 
+INFO | NetshHelper | T1546.007 | Microsoft\NetSh | dhcpclient | dhcpcmonitor.dll | 
+INFO | NetshHelper | T1546.007 | Microsoft\NetSh | dnsclient | nshdnsclient.dll | 
+INFO | NetshHelper | T1546.007 | Microsoft\NetSh | dot3cfg | dot3cfg.dll | 
+INFO | NetshHelper | T1546.007 | Microsoft\NetSh | fwcfg | fwcfg.dll | 
+INFO | NetshHelper | T1546.007 | Microsoft\NetSh | hnetmon | hnetmon.dll | 
+INFO | NetshHelper | T1546.007 | Microsoft\NetSh | netiohlp | netiohlp.dll | 
+INFO | NetshHelper | T1546.007 | Microsoft\NetSh | netprofm | netprofm.dll | 
+INFO | NetshHelper | T1546.007 | Microsoft\NetSh | nettrace | nettrace.dll | 
+INFO | NetshHelper | T1546.007 | Microsoft\NetSh | nshhttp | nshhttp.dll | 
+INFO | NetshHelper | T1546.007 | Microsoft\NetSh | nshipsec | nshipsec.dll | 
+INFO | NetshHelper | T1546.007 | Microsoft\NetSh | nshwfp | nshwfp.dll | 
+INFO | NetshHelper | T1546.007 | Microsoft\NetSh | peerdistsh | peerdistsh.dll | 
+INFO | NetshHelper | T1546.007 | Microsoft\NetSh | rpc | rpcnsh.dll | 
+INFO | NetshHelper | T1546.007 | Microsoft\NetSh | whhelper | whhelper.dll | 
+INFO | NetshHelper | T1546.007 | Microsoft\NetSh | wlancfg | wlancfg.dll | 
+INFO | NetshHelper | T1546.007 | Microsoft\NetSh | wshelper | wshelper.dll | 
+INFO | NetshHelper | T1546.007 | Microsoft\NetSh | wwancfg | wwancfg.dll | 
+INFO | Run | T1547.001 | Software\Microsoft\Windows\CurrentVersion\Run | MicrosoftEdgeAutoLaunch_F53C4014C5BE7CFFDC40ED16367C69F9 | "C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --no-startup-window --win-session-start | 1036,2248,2788,6040,6872,7204,
+INFO | Run | T1547.001 | Software\Microsoft\Windows\CurrentVersion\Run | OneDrive | "C:\Users\Robert Paulson\AppData\Local\Microsoft\OneDrive\OneDrive.exe" /background | 1300
+INFO | Run | T1547.001 | Software\Microsoft\Windows\CurrentVersion\Run | OneDriveSetup | C:\Windows\System32\OneDriveSetup.exe /thfirstsetup | 
+INFO | Run | T1547.001 | Software\Microsoft\Windows\CurrentVersion\Run | OneDriveSetup | C:\Windows\System32\OneDriveSetup.exe /thfirstsetup | 
+INFO | Run | T1547.001 | Microsoft\Windows\CurrentVersion\Run | SecurityHealth | %windir%\system32\SecurityHealthSystray.exe | 5072,8772,9704,9744
+INFO | Run | T1547.001 | Microsoft\Windows\CurrentVersion\Run | VMware User Process | "C:\Program Files\VMware\VMware Tools\vmtoolsd.exe" -n vmusr | 2400,3112
+INFO | Service | T1543.003 | ControlSet001\Services\3ware | 3ware | System32\drivers\3ware.sys | 
+INFO | Service | T1543.003 | ControlSet001\Services\ACPI | ACPI | System32\drivers\ACPI.sys | 
+INFO | Service | T1543.003 | ControlSet001\Services\ADP80XX | ADP80XX | System32\drivers\ADP80XX.SYS | 
+INFO | Service | T1543.003 | ControlSet001\Services\AFD | AFD | \SystemRoot\system32\drivers\afd.sys | 
+INFO | Service | T1543.003 | ControlSet001\Services\AppleSSD | AppleSSD | System32\drivers\AppleSSD.sys | 
+INFO | Service | T1543.003 | ControlSet001\Services\AudioEndpointBuilder | AudioEndpointBuilder | %SystemRoot%\System32\svchost.exe -k LocalSystemNetworkRestricted -p  [ServiceDll=%SystemRoot%\System32\AudioE | 
+INFO | Service | T1543.003 | ControlSet001\Services\Audiosrv | Audiosrv | %SystemRoot%\System32\svchost.exe -k LocalServiceNetworkRestricted -p  [ServiceDll=%SystemRoot%\System32\Audio | 
+INFO | Service | T1543.003 | ControlSet001\Services\BFE | BFE | %systemroot%\system32\svchost.exe -k LocalServiceNoNetworkFirewall -p  [ServiceDll=%SystemRoot%\System32\bfe.d | 
+INFO | Service | T1543.003 | ControlSet001\Services\BITS | BITS | %SystemRoot%\System32\svchost.exe -k netsvcs -p  [ServiceDll=%SystemRoot%\System32\qmgr.dll] | 
+INFO | Service | T1543.003 | ControlSet001\Services\BasicDisplay | BasicDisplay | \SystemRoot\System32\DriverStore\FileRepository\basicdisplay.inf_amd64_a0afd1c1603bc477\BasicDisplay.sys | 
+INFO | Service | T1543.003 | ControlSet001\Services\BasicRender | BasicRender | \SystemRoot\System32\DriverStore\FileRepository\basicrender.inf_amd64_5a35c75db01c44c7\BasicRender.sys | 
+INFO | Service | T1543.003 | ControlSet001\Services\BrokerInfrastructure | BrokerInfrastructure | %SystemRoot%\system32\svchost.exe -k DcomLaunch -p  [ServiceDll=%SystemRoot%\System32\psmsrv.dll] | 
+INFO | ShellServiceObject | T1546 | Microsoft\Windows\CurrentVersion\ShellServiceObjectDelayLoad | WebCheck | {E6FB5E20-DE35-11CF-9C87-00AA005127ED} | 
+INFO | TimeProvider | T1547.003 | ControlSet001\Services\W32Time\TimeProviders\NtpClient | NtpClient | %systemroot%\system32\w32time.dll | 
+INFO | TimeProvider | T1547.003 | ControlSet001\Services\W32Time\TimeProviders\NtpServer | NtpServer | %systemroot%\system32\w32time.dll | 
+INFO | TimeProvider | T1547.003 | ControlSet001\Services\W32Time\TimeProviders\VMICTimeProvider | VMICTimeProvider | %SystemRoot%\System32\vmictimeprovider.dll | 
+INFO | Winlogon | T1547.004 | Microsoft\Windows NT\CurrentVersion\Winlogon | Shell | explorer.exe | 4744
+INFO | Winlogon | T1547.004 | Microsoft\Windows NT\CurrentVersion\Winlogon | Userinit | C:\WINDOWS\system32\userinit.exe, | 4656
+INFO | Winlogon | T1547.004 | Microsoft\Windows NT\CurrentVersion\Winlogon | VMApplet | SystemPropertiesPerformance.exe /pagefile | 
