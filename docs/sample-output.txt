@@ -1,0 +1,218 @@
+Volatility 3 Framework 2.28.2
+
+Score	Category	ATT&CK	Hive	Key	Name	Data	Last Write Time	Flags	Running PIDs
+
+MEDIUM	Run	T1547.001	WINDOWS/system32/config/software	Microsoft\Windows\CurrentVersion\Run	Pictometry	C:\WINDOWS\pictometry.vbs	2005-06-05 21:08:16.000000 UTC	SCRIPT_HOST	
+MEDIUM	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\NAVAPEL	NAVAPEL	\??\C:\Program Files\Symantec_Client_Security\Symantec AntiVirus\NAVAPEL.SYS	2005-06-25 16:46:58.000000 UTC	UNQUOTED_PATH	
+MEDIUM	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\SmcService	SmcService	C:\Program Files\Sygate\SPF\smc.exe	2005-06-25 16:46:58.000000 UTC	UNQUOTED_PATH	
+MEDIUM	WinlogonNotify	T1547.004	WINDOWS/system32/config/software	Microsoft\Windows NT\CurrentVersion\Winlogon\Notify\NavLogon	NavLogon	C:\WINDOWS\System32\NavLogon.dll	2004-05-12 22:25:14.000000 UTC	NOTIFY_DLL	
+INFO	ActiveSetup	T1547.014	WINDOWS/system32/config/software	Microsoft\Active Setup\Installed Components\>{22d6f312-b0f6-11d0-94ab-0080c74c7e95}	>{22d6f312-b0f6-11d0-94ab-0080c74c7e95}	C:\WINDOWS\inf\unregmp2.exe /ShowWMP	2004-09-14 03:54:21.000000 UTC		
+INFO	ActiveSetup	T1547.014	WINDOWS/system32/config/software	Microsoft\Active Setup\Installed Components\>{26923b43-4d38-484f-9b9e-de460746276c}	>{26923b43-4d38-484f-9b9e-de460746276c}	%systemroot%\system32\shmgrate.exe OCInstallUserConfigIE	2004-05-05 14:10:34.000000 UTC		
+INFO	ActiveSetup	T1547.014	WINDOWS/system32/config/software	Microsoft\Active Setup\Installed Components\>{60B49E34-C7CC-11D0-8953-00A0C90347FF}MICROS	>{60B49E34-C7CC-11D0-8953-00A0C90347FF}MICROS	RunDLL32 IEDKCS32.DLL,BrandIE4 SIGNUP	2004-05-05 03:23:42.000000 UTC		
+INFO	ActiveSetup	T1547.014	WINDOWS/system32/config/software	Microsoft\Active Setup\Installed Components\>{881dd1c5-3dcf-431b-b061-f3f88e8be88a}	>{881dd1c5-3dcf-431b-b061-f3f88e8be88a}	%systemroot%\system32\shmgrate.exe OCInstallUserConfigOE	2004-05-05 14:10:34.000000 UTC		
+INFO	ActiveSetup	T1547.014	WINDOWS/system32/config/software	Microsoft\Active Setup\Installed Components\{2C7339CF-2B09-4501-B3F3-F3508C9228ED}	{2C7339CF-2B09-4501-B3F3-F3508C9228ED}	%SystemRoot%\system32\regsvr32.exe /s /n /i:/UserInstall %SystemRoot%\system32\themeui.dll	2004-05-05 03:24:09.000000 UTC		
+INFO	ActiveSetup	T1547.014	WINDOWS/system32/config/software	Microsoft\Active Setup\Installed Components\{44BBA840-CC51-11CF-AAFA-00AA00B6015C}	{44BBA840-CC51-11CF-AAFA-00AA00B6015C}	"%ProgramFiles%\Outlook Express\setup50.exe" /APP:OE /CALLER:WINNT /user /install	2004-08-18 00:48:13.000000 UTC		
+INFO	ActiveSetup	T1547.014	WINDOWS/system32/config/software	Microsoft\Active Setup\Installed Components\{44BBA842-CC51-11CF-AAFA-00AA00B6015B}	{44BBA842-CC51-11CF-AAFA-00AA00B6015B}	rundll32.exe advpack.dll,LaunchINFSection C:\WINDOWS\INF\msnetmtg.inf,NetMtg.Install.PerUser.NT	2004-05-05 03:23:51.000000 UTC		
+INFO	ActiveSetup	T1547.014	WINDOWS/system32/config/software	Microsoft\Active Setup\Installed Components\{4b218e3e-bc98-4770-93d3-2731b9329278}	{4b218e3e-bc98-4770-93d3-2731b9329278}	%SystemRoot%\System32\rundll32.exe setupapi,InstallHinfSection MarketplaceLinkInstall 896 %systemroot%\inf\ie.inf	2004-08-18 00:48:05.000000 UTC		
+INFO	ActiveSetup	T1547.014	WINDOWS/system32/config/software	Microsoft\Active Setup\Installed Components\{5945c046-1e7d-11d1-bc44-00c04fd912be}	{5945c046-1e7d-11d1-bc44-00c04fd912be}	rundll32.exe advpack.dll,LaunchINFSection C:\WINDOWS\INF\msmsgs.inf,BLC.QuietInstall.PerUser	2004-08-18 00:48:14.000000 UTC		
+INFO	ActiveSetup	T1547.014	WINDOWS/system32/config/software	Microsoft\Active Setup\Installed Components\{6BF52A52-394A-11d3-B153-00C04F79FAA6}	{6BF52A52-394A-11d3-B153-00C04F79FAA6}	rundll32.exe advpack.dll,LaunchINFSection C:\WINDOWS\INF\wmp10.inf,PerUserStub	2004-09-14 03:51:37.000000 UTC		
+INFO	ActiveSetup	T1547.014	WINDOWS/system32/config/software	Microsoft\Active Setup\Installed Components\{7790769C-0471-11d2-AF11-00C04FA35D02}	{7790769C-0471-11d2-AF11-00C04FA35D02}	"%ProgramFiles%\Outlook Express\setup50.exe" /APP:WAB /CALLER:WINNT /user /install	2004-08-18 00:48:13.000000 UTC		
+INFO	ActiveSetup	T1547.014	WINDOWS/system32/config/software	Microsoft\Active Setup\Installed Components\{89820200-ECBD-11cf-8B85-00AA005B4340}	{89820200-ECBD-11cf-8B85-00AA005B4340}	regsvr32.exe /s /n /i:U shell32.dll	2004-08-18 00:48:13.000000 UTC		
+INFO	ActiveSetup	T1547.014	WINDOWS/system32/config/software	Microsoft\Active Setup\Installed Components\{89820200-ECBD-11cf-8B85-00AA005B4383}	{89820200-ECBD-11cf-8B85-00AA005B4383}	%SystemRoot%\system32\ie4uinit.exe	2004-08-18 00:48:13.000000 UTC		
+INFO	ActiveSetup	T1547.014	WINDOWS/system32/config/software	Microsoft\Active Setup\Installed Components\{89B4C1CD-B018-4511-B0A1-5476DBF70820}	{89B4C1CD-B018-4511-B0A1-5476DBF70820}	C:\WINDOWS\System32\Rundll32.exe C:\WINDOWS\System32\mscories.dll,Install	2004-05-05 14:47:17.000000 UTC		
+INFO	ActiveSetup	T1547.014	WINDOWS/system32/config/software	Microsoft\Active Setup\Installed Components\{8b15971b-5355-4c82-8c07-7e181ea07608}	{8b15971b-5355-4c82-8c07-7e181ea07608}	rundll32.exe advpack.dll,LaunchINFSection C:\WINDOWS\INF\fxsocm.inf,Fax.Install.PerUser	2004-05-05 03:54:34.000000 UTC		
+INFO	AppInit_DLLs	T1546.010	WINDOWS/system32/config/software	Microsoft\Windows NT\CurrentVersion\Windows	AppInit_DLLs		2004-05-04 23:09:50.000000 UTC		
+INFO	BHO	T1176	WINDOWS/system32/config/software	Microsoft\Windows\CurrentVersion\Explorer\Browser Helper Objects\{06849E9F-C8D7-4D59-B87D-784B7D6BE0B3}	{06849E9F-C8D7-4D59-B87D-784B7D6BE0B3}	C:\Program Files\Adobe\Acrobat 6.0\Reader\ActiveX\AcroIEHelper.dll	2004-09-04 04:29:34.000000 UTC		
+INFO	BHO	T1176	WINDOWS/system32/config/software	Microsoft\Windows\CurrentVersion\Explorer\Browser Helper Objects\{09AF76DD-6988-4664-97D0-362F1011E311}	{09AF76DD-6988-4664-97D0-362F1011E311}	C:\Program Files\Pluck Corporation\Pluck\PluckExplorerBar.dll	2004-10-20 17:49:05.000000 UTC		
+INFO	BHO	T1176	WINDOWS/system32/config/software	Microsoft\Windows\CurrentVersion\Explorer\Browser Helper Objects\{53707962-6F74-2D53-2644-206D7942484F}	{53707962-6F74-2D53-2644-206D7942484F}	C:\PROGRA~1\SPYBOT~1\SDHelper.dll	2004-10-08 05:19:35.000000 UTC		
+INFO	BHO	T1176	WINDOWS/system32/config/software	Microsoft\Windows\CurrentVersion\Explorer\Browser Helper Objects\{AA58ED58-01DD-4d91-8333-CF10577473F7}	{AA58ED58-01DD-4d91-8333-CF10577473F7}	c:\program files\google\googletoolbar1.dll	2004-08-17 23:40:25.000000 UTC		
+INFO	BootExecute	T1547	WINDOWS/system32/config/system	ControlSet001\Control\Session Manager	BootExecute	autocheck autochk *	2005-06-01 04:09:30.000000 UTC		
+INFO	CmdAutoRun	T1546	WINDOWS/system32/config/software	Microsoft\Command Processor	AutoRun		2004-05-04 23:09:50.000000 UTC		
+INFO	Drivers32	T1546	WINDOWS/system32/config/software	Microsoft\Windows NT\CurrentVersion\Drivers32	aux	wdmaud.drv	2004-05-10 13:40:17.000000 UTC		
+INFO	Drivers32	T1546	WINDOWS/system32/config/software	Microsoft\Windows NT\CurrentVersion\Drivers32	midi	wdmaud.drv	2004-05-10 13:40:17.000000 UTC		
+INFO	Drivers32	T1546	WINDOWS/system32/config/software	Microsoft\Windows NT\CurrentVersion\Drivers32	midimapper	midimap.dll	2004-05-10 13:40:17.000000 UTC		
+INFO	Drivers32	T1546	WINDOWS/system32/config/software	Microsoft\Windows NT\CurrentVersion\Drivers32	mixer	wdmaud.drv	2004-05-10 13:40:17.000000 UTC		
+INFO	Drivers32	T1546	WINDOWS/system32/config/software	Microsoft\Windows NT\CurrentVersion\Drivers32	msacm.iac2	C:\WINDOWS\System32\iac25_32.ax	2004-05-10 13:40:17.000000 UTC		
+INFO	Drivers32	T1546	WINDOWS/system32/config/software	Microsoft\Windows NT\CurrentVersion\Drivers32	msacm.imaadpcm	imaadp32.acm	2004-05-10 13:40:17.000000 UTC		
+INFO	Drivers32	T1546	WINDOWS/system32/config/software	Microsoft\Windows NT\CurrentVersion\Drivers32	msacm.l3acm	l3codecx.acm	2004-05-10 13:40:17.000000 UTC		
+INFO	Drivers32	T1546	WINDOWS/system32/config/software	Microsoft\Windows NT\CurrentVersion\Drivers32	msacm.msadpcm	msadp32.acm	2004-05-10 13:40:17.000000 UTC		
+INFO	Drivers32	T1546	WINDOWS/system32/config/software	Microsoft\Windows NT\CurrentVersion\Drivers32	msacm.msaudio1	msaud32.acm	2004-05-10 13:40:17.000000 UTC		
+INFO	Drivers32	T1546	WINDOWS/system32/config/software	Microsoft\Windows NT\CurrentVersion\Drivers32	msacm.msg711	msg711.acm	2004-05-10 13:40:17.000000 UTC		
+INFO	Drivers32	T1546	WINDOWS/system32/config/software	Microsoft\Windows NT\CurrentVersion\Drivers32	msacm.msg723	msg723.acm	2004-05-10 13:40:17.000000 UTC		
+INFO	Drivers32	T1546	WINDOWS/system32/config/software	Microsoft\Windows NT\CurrentVersion\Drivers32	msacm.msgsm610	msgsm32.acm	2004-05-10 13:40:17.000000 UTC		
+INFO	Drivers32	T1546	WINDOWS/system32/config/software	Microsoft\Windows NT\CurrentVersion\Drivers32	msacm.sl_anet	sl_anet.acm	2004-05-10 13:40:17.000000 UTC		
+INFO	Drivers32	T1546	WINDOWS/system32/config/software	Microsoft\Windows NT\CurrentVersion\Drivers32	msacm.trspch	tssoft32.acm	2004-05-10 13:40:17.000000 UTC		
+INFO	Drivers32	T1546	WINDOWS/system32/config/software	Microsoft\Windows NT\CurrentVersion\Drivers32	vidc.I420	msh263.drv	2004-05-10 13:40:17.000000 UTC		
+INFO	Drivers32	T1546	WINDOWS/system32/config/software	Microsoft\Windows NT\CurrentVersion\Drivers32	vidc.M261	msh261.drv	2004-05-10 13:40:17.000000 UTC		
+INFO	Drivers32	T1546	WINDOWS/system32/config/software	Microsoft\Windows NT\CurrentVersion\Drivers32	vidc.M263	msh263.drv	2004-05-10 13:40:17.000000 UTC		
+INFO	Drivers32	T1546	WINDOWS/system32/config/software	Microsoft\Windows NT\CurrentVersion\Drivers32	vidc.cvid	iccvid.dll	2004-05-10 13:40:17.000000 UTC		
+INFO	Drivers32	T1546	WINDOWS/system32/config/software	Microsoft\Windows NT\CurrentVersion\Drivers32	vidc.iv31	ir32_32.dll	2004-05-10 13:40:17.000000 UTC		
+INFO	Drivers32	T1546	WINDOWS/system32/config/software	Microsoft\Windows NT\CurrentVersion\Drivers32	vidc.iv32	ir32_32.dll	2004-05-10 13:40:17.000000 UTC		
+INFO	Drivers32	T1546	WINDOWS/system32/config/software	Microsoft\Windows NT\CurrentVersion\Drivers32	vidc.iv41	ir41_32.ax	2004-05-10 13:40:17.000000 UTC		
+INFO	Drivers32	T1546	WINDOWS/system32/config/software	Microsoft\Windows NT\CurrentVersion\Drivers32	vidc.iv50	ir50_32.dll	2004-05-10 13:40:17.000000 UTC		
+INFO	Drivers32	T1546	WINDOWS/system32/config/software	Microsoft\Windows NT\CurrentVersion\Drivers32	vidc.iyuv	iyuv_32.dll	2004-05-10 13:40:17.000000 UTC		
+INFO	Drivers32	T1546	WINDOWS/system32/config/software	Microsoft\Windows NT\CurrentVersion\Drivers32	vidc.mrle	msrle32.dll	2004-05-10 13:40:17.000000 UTC		
+INFO	Drivers32	T1546	WINDOWS/system32/config/software	Microsoft\Windows NT\CurrentVersion\Drivers32	vidc.msvc	msvidc32.dll	2004-05-10 13:40:17.000000 UTC		
+INFO	Drivers32	T1546	WINDOWS/system32/config/software	Microsoft\Windows NT\CurrentVersion\Drivers32	vidc.uyvy	msyuv.dll	2004-05-10 13:40:17.000000 UTC		
+INFO	Drivers32	T1546	WINDOWS/system32/config/software	Microsoft\Windows NT\CurrentVersion\Drivers32	vidc.yuy2	msyuv.dll	2004-05-10 13:40:17.000000 UTC		
+INFO	Drivers32	T1546	WINDOWS/system32/config/software	Microsoft\Windows NT\CurrentVersion\Drivers32	vidc.yvu9	tsbyuv.dll	2004-05-10 13:40:17.000000 UTC		
+INFO	Drivers32	T1546	WINDOWS/system32/config/software	Microsoft\Windows NT\CurrentVersion\Drivers32	vidc.yvyu	msyuv.dll	2004-05-10 13:40:17.000000 UTC		
+INFO	Drivers32	T1546	WINDOWS/system32/config/software	Microsoft\Windows NT\CurrentVersion\Drivers32	wave	wdmaud.drv	2004-05-10 13:40:17.000000 UTC		
+INFO	Drivers32	T1546	WINDOWS/system32/config/software	Microsoft\Windows NT\CurrentVersion\Drivers32	wavemapper	msacm32.drv	2004-05-10 13:40:17.000000 UTC		
+INFO	ExeHijack	T1546.001	WINDOWS/system32/config/software	Classes\batfile\shell\open\command	(Default)	"%1" %*	2004-05-04 23:09:49.000000 UTC		
+INFO	ExeHijack	T1546.001	WINDOWS/system32/config/software	Classes\cmdfile\shell\open\command	(Default)	"%1" %*	2004-05-04 23:09:49.000000 UTC		
+INFO	ExeHijack	T1546.001	WINDOWS/system32/config/software	Classes\comfile\shell\open\command	(Default)	"%1" %*	2004-05-04 23:09:49.000000 UTC		
+INFO	ExeHijack	T1546.001	WINDOWS/system32/config/software	Classes\exefile\shell\open\command	(Default)	"%1" %*	2004-05-04 23:09:49.000000 UTC		
+INFO	IFEO-Debugger	T1546.012	WINDOWS/system32/config/software	Microsoft\Windows NT\CurrentVersion\Image File Execution Options\Your Image File Name Here without a path	Your Image File Name Here without a path	ntsd -d	2004-05-04 23:09:50.000000 UTC		
+INFO	LSA	T1547.002	WINDOWS/system32/config/system	ControlSet001\Control\Lsa	Authentication Packages	msv1_0	2005-06-25 16:47:32.000000 UTC		
+INFO	LSA	T1547.002	WINDOWS/system32/config/system	ControlSet001\Control\Lsa	Notification Packages	scecli	2005-06-25 16:47:32.000000 UTC		
+INFO	LSA	T1547.002	WINDOWS/system32/config/system	ControlSet001\Control\Lsa	Security Packages	kerberos | msv1_0 | schannel | wdigest	2005-06-25 16:47:32.000000 UTC		
+INFO	NetshHelper	T1546.007	WINDOWS/system32/config/software	Microsoft\NetSh	1	ipmontr.dll	2005-03-18 22:22:22.000000 UTC		
+INFO	NetshHelper	T1546.007	WINDOWS/system32/config/software	Microsoft\NetSh	2	ifmon.dll	2005-03-18 22:22:22.000000 UTC		
+INFO	NetshHelper	T1546.007	WINDOWS/system32/config/software	Microsoft\NetSh	3	ippromon.dll	2005-03-18 22:22:22.000000 UTC		
+INFO	NetshHelper	T1546.007	WINDOWS/system32/config/software	Microsoft\NetSh	4	rasmontr.dll	2005-03-18 22:22:22.000000 UTC		
+INFO	NetshHelper	T1546.007	WINDOWS/system32/config/software	Microsoft\NetSh	5	ipxmontr.dll	2005-03-18 22:22:22.000000 UTC		
+INFO	NetshHelper	T1546.007	WINDOWS/system32/config/software	Microsoft\NetSh	6	ipxpromn.dll	2005-03-18 22:22:22.000000 UTC		
+INFO	NetshHelper	T1546.007	WINDOWS/system32/config/software	Microsoft\NetSh	FWCFG	fwcfg.dll	2005-03-18 22:22:22.000000 UTC		
+INFO	NetshHelper	T1546.007	WINDOWS/system32/config/software	Microsoft\NetSh	dgnet	dgnet.dll	2005-03-18 22:22:22.000000 UTC		
+INFO	NetshHelper	T1546.007	WINDOWS/system32/config/software	Microsoft\NetSh	hnetmon	hnetmon.dll	2005-03-18 22:22:22.000000 UTC		
+INFO	NetshHelper	T1546.007	WINDOWS/system32/config/software	Microsoft\NetSh	ipv6mon	ipv6mon.dll	2005-03-18 22:22:22.000000 UTC		
+INFO	NetshHelper	T1546.007	WINDOWS/system32/config/software	Microsoft\NetSh	p2pnetsh	p2pnetsh.dll	2005-03-18 22:22:22.000000 UTC		
+INFO	NetworkProvider	T1556	WINDOWS/system32/config/system	ControlSet001\Control\NetworkProvider\Order	ProviderOrder	RDPNP,LanmanWorkstation,WebClient,PnSson	2004-05-05 19:39:46.000000 UTC		
+INFO	PrintMonitor	T1547.010	WINDOWS/system32/config/system	ControlSet001\Control\Print\Monitors\BJ Language Monitor	BJ Language Monitor	cnbjmon.dll	2004-05-04 23:09:50.000000 UTC		
+INFO	PrintMonitor	T1547.010	WINDOWS/system32/config/system	ControlSet001\Control\Print\Monitors\Local Port	Local Port	localspl.dll	2004-05-04 23:09:50.000000 UTC		
+INFO	PrintMonitor	T1547.010	WINDOWS/system32/config/system	ControlSet001\Control\Print\Monitors\Microsoft Document Imaging Writer Monitor	Microsoft Document Imaging Writer Monitor	mdimon.dll	2004-09-18 04:05:13.000000 UTC		
+INFO	PrintMonitor	T1547.010	WINDOWS/system32/config/system	ControlSet001\Control\Print\Monitors\Microsoft Shared Fax Monitor	Microsoft Shared Fax Monitor	FXSMON.DLL	2004-05-05 03:54:39.000000 UTC		
+INFO	PrintMonitor	T1547.010	WINDOWS/system32/config/system	ControlSet001\Control\Print\Monitors\PJL Language Monitor	PJL Language Monitor	pjlmon.dll	2004-05-05 03:17:38.000000 UTC		
+INFO	PrintMonitor	T1547.010	WINDOWS/system32/config/system	ControlSet001\Control\Print\Monitors\Standard TCP/IP Port	Standard TCP/IP Port	tcpmon.dll	2004-08-18 00:10:11.000000 UTC		
+INFO	PrintMonitor	T1547.010	WINDOWS/system32/config/system	ControlSet001\Control\Print\Monitors\USB Monitor	USB Monitor	usbmon.dll	2004-05-04 23:09:50.000000 UTC		
+INFO	Run	T1547.001	WINDOWS/system32/config/software	Microsoft\Windows\CurrentVersion\Run	AdaptecDirectCD	"C:\Program Files\Roxio\Easy CD Creator 5\DirectCD\DirectCD.exe"	2005-06-05 21:08:16.000000 UTC		1936
+INFO	Run	T1547.001	WINDOWS/system32/config/software	Microsoft\Windows\CurrentVersion\Run	AtiPTA	Atiptaxx.exe	2005-06-05 21:08:16.000000 UTC		2040
+INFO	Run	T1547.001	WINDOWS/system32/config/software	Microsoft\Windows\CurrentVersion\Run	BackgroundSwitcher	C:\WINDOWS\System32\bgswitch.exe	2005-06-05 21:08:16.000000 UTC		
+INFO	Run	T1547.001	WINDOWS/system32/config/software	Microsoft\Windows\CurrentVersion\Run	CoolSwitch	C:\WINDOWS\System32\taskswitch.exe	2005-06-05 21:08:16.000000 UTC		1952
+INFO	Run	T1547.001	WINDOWS/system32/config/software	Microsoft\Windows\CurrentVersion\Run	FastUser	C:\WINDOWS\System32\fast.exe	2005-06-05 21:08:16.000000 UTC		1700,1960
+INFO	Run	T1547.001	WINDOWS/system32/config/software	Microsoft\Windows\CurrentVersion\Run	ISLP2STA.EXE	ISLP2STA.EXE START	2005-06-05 21:08:16.000000 UTC		
+INFO	Run	T1547.001	WINDOWS/system32/config/software	Microsoft\Windows\CurrentVersion\Run	Logitech Utility	Logi_MwX.Exe	2005-06-05 21:08:16.000000 UTC		
+INFO	Run	T1547.001	WINDOWS/system32/config/software	Microsoft\Windows\CurrentVersion\Run	MsmqIntCert	regsvr32 /s mqrt.dll	2005-06-05 21:08:16.000000 UTC		
+INFO	Run	T1547.001	WINDOWS/system32/config/software	Microsoft\Windows\CurrentVersion\Run	QuickTime Task	"C:\Program Files\QuickTime\qttask.exe" -atboottime	2005-06-05 21:08:16.000000 UTC		
+INFO	Run	T1547.001	WINDOWS/system32/config/software	Microsoft\Windows\CurrentVersion\Run	SmcService	C:\PROGRA~1\Sygate\SPF\smc.exe -startgui	2005-06-05 21:08:16.000000 UTC		876
+INFO	Run	T1547.001	WINDOWS/system32/config/software	Microsoft\Windows\CurrentVersion\Run	SunJavaUpdateSched	C:\Program Files\Java\jre1.5.0_02\bin\jusched.exe	2005-06-05 21:08:16.000000 UTC		
+INFO	Run	T1547.001	WINDOWS/system32/config/software	Microsoft\Windows\CurrentVersion\Run	TkBellExe	"C:\Program Files\Common Files\Real\Update_OB\realsched.exe"  -osboot	2005-06-05 21:08:16.000000 UTC		
+INFO	Run	T1547.001	WINDOWS/system32/config/software	Microsoft\Windows\CurrentVersion\Run	vptray	C:\PROGRA~1\SYMANT~1\SYMANT~1\vptray.exe	2005-06-05 21:08:16.000000 UTC		1980
+INFO	SecurityProviders	T1547.005	WINDOWS/system32/config/system	ControlSet001\Control\SecurityProviders	SecurityProviders	msapsspc.dll, schannel.dll, digest.dll, msnsspc.dll	2004-08-18 00:10:11.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\ACPI	ACPI	System32\DRIVERS\ACPI.sys	2005-06-25 16:46:58.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\AFD	AFD	\SystemRoot\System32\drivers\afd.sys	2005-06-25 16:46:58.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\Ati HotKey Poller	Ati HotKey Poller	%SystemRoot%\system32\ati2evxx.exe	2005-06-25 16:46:58.000000 UTC		432
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\AudioSrv	AudioSrv	%SystemRoot%\System32\svchost.exe -k netsvcs  [ServiceDll=%SystemRoot%\System32\audiosrv.dll]	2005-06-25 16:46:58.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\Browser	Browser	%SystemRoot%\System32\svchost.exe -k netsvcs  [ServiceDll=%SystemRoot%\System32\browser.dll]	2005-06-25 16:46:58.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\Cdrom	Cdrom	System32\DRIVERS\cdrom.sys	2005-06-25 16:47:28.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\Compbatt	Compbatt	System32\DRIVERS\compbatt.sys	2005-06-25 16:46:58.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\CryptSvc	CryptSvc	%SystemRoot%\system32\svchost.exe -k netsvcs  [ServiceDll=%SystemRoot%\System32\cryptsvc.dll]	2005-06-25 16:46:58.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\DcomLaunch	DcomLaunch	%SystemRoot%\system32\svchost -k DcomLaunch  [ServiceDll=%SystemRoot%\system32\rpcss.dll]	2005-06-25 16:46:58.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\DefWatch	DefWatch	C:\PROGRA~1\SYMANT~1\SYMANT~1\DefWatch.exe	2005-06-25 16:46:58.000000 UTC		864
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\Dhcp	Dhcp	%SystemRoot%\System32\svchost.exe -k netsvcs  [ServiceDll=%SystemRoot%\System32\dhcpcsvc.dll]	2005-06-25 16:46:58.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\Disk	Disk	System32\DRIVERS\disk.sys	2005-06-25 16:47:01.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\Dnscache	Dnscache	%SystemRoot%\System32\svchost.exe -k NetworkService  [ServiceDll=%SystemRoot%\System32\dnsrslvr.dll]	2005-06-25 16:46:58.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\ERSvc	ERSvc	%SystemRoot%\System32\svchost.exe -k netsvcs  [ServiceDll=%SystemRoot%\System32\ersvc.dll]	2005-06-25 16:46:58.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\Eventlog	Eventlog	%SystemRoot%\system32\services.exe	2004-08-18 00:10:17.000000 UTC		580
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\FastUserSwitchingCompatibility	FastUserSwitchingCompatibility	%SystemRoot%\System32\svchost.exe -k netsvcs  [ServiceDll=%SystemRoot%\System32\shsvcs.dll]	2005-06-25 16:46:58.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\Fax	Fax	%systemroot%\system32\fxssvc.exe	2005-06-25 16:46:58.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\FltMgr	FltMgr	system32\drivers\fltmgr.sys	2005-06-25 16:46:58.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\Ftdisk	Ftdisk	System32\DRIVERS\ftdisk.sys	2005-06-25 16:46:58.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\HidServ	HidServ	%SystemRoot%\System32\svchost.exe -k netsvcs  [ServiceDll=%SystemRoot%\System32\hidserv.dll]	2005-06-25 16:46:58.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\IPSec	IPSec	System32\DRIVERS\ipsec.sys	2005-06-25 16:46:58.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\Imapi	Imapi	System32\DRIVERS\imapi.sys	2005-06-25 16:47:28.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\IntelIde	IntelIde	System32\DRIVERS\intelide.sys	2005-06-25 16:46:59.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\InteractiveLogon	InteractiveLogon	C:\WINDOWS\System32\Fast.exe -service	2005-06-25 16:46:58.000000 UTC		1700,1960
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\Iprip	Iprip	%SystemRoot%\System32\svchost.exe -k netsvcs  [ServiceDll=%SystemRoot%\System32\iprip.dll]	2005-06-25 16:46:58.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\Kbdclass	Kbdclass	System32\DRIVERS\kbdclass.sys	2005-06-25 16:46:58.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\LmHosts	LmHosts	%SystemRoot%\System32\svchost.exe -k LocalService  [ServiceDll=%SystemRoot%\System32\lmhsvc.dll]	2005-06-25 16:46:58.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\MRxSmb	MRxSmb	System32\DRIVERS\mrxsmb.sys	2005-06-25 16:46:58.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\MSMQ	MSMQ	C:\WINDOWS\System32\mqsvc.exe	2005-06-25 16:46:58.000000 UTC		1948
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\MSMQTriggers	MSMQTriggers	C:\WINDOWS\System32\mqtgsvc.exe	2005-06-25 16:46:58.000000 UTC		2536
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\Mouclass	Mouclass	System32\DRIVERS\mouclass.sys	2005-06-25 16:46:58.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\NetBIOS	NetBIOS	System32\DRIVERS\netbios.sys	2005-06-25 16:46:58.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\NetBT	NetBT	System32\DRIVERS\netbt.sys	2005-06-25 16:46:58.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\NetworkX	NetworkX	\SystemRoot\system32\ckldrv.sys	2005-06-25 16:46:58.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\Norton AntiVirus Server	Norton AntiVirus Server	C:\PROGRA~1\SYMANT~1\SYMANT~1\Rtvscan.exe	2005-06-25 16:46:58.000000 UTC		1304
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\P3	P3	System32\DRIVERS\p3.sys	2005-06-25 16:46:58.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\PCI	PCI	System32\DRIVERS\pci.sys	2005-06-25 16:46:59.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\Pcmcia	Pcmcia	System32\DRIVERS\pcmcia.sys	2005-06-25 16:46:59.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\PlugPlay	PlugPlay	%SystemRoot%\system32\services.exe	2004-08-18 00:10:17.000000 UTC		580
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\PolicyAgent	PolicyAgent	%SystemRoot%\System32\lsass.exe	2005-06-25 16:46:58.000000 UTC		592
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\ProtectedStorage	ProtectedStorage	%SystemRoot%\system32\lsass.exe	2005-06-25 16:46:58.000000 UTC		592
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\PxHelp20	PxHelp20	System32\DRIVERS\PxHelp20.sys	2005-06-25 16:47:02.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\RDPCDD	RDPCDD	System32\DRIVERS\RDPCDD.sys	2005-06-25 16:46:58.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\RasAcd	RasAcd	System32\DRIVERS\rasacd.sys	2005-06-25 16:46:58.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\Rdbss	Rdbss	System32\DRIVERS\rdbss.sys	2005-06-25 16:46:58.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\RemoteRegistry	RemoteRegistry	%SystemRoot%\system32\svchost.exe -k LocalService  [ServiceDll=%SystemRoot%\system32\regsvc.dll]	2005-06-25 16:46:58.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\RpcSs	RpcSs	%SystemRoot%\system32\svchost -k rpcss  [ServiceDll=%SystemRoot%\system32\rpcss.dll]	2005-06-25 16:46:58.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\SENS	SENS	%SystemRoot%\system32\svchost.exe -k netsvcs  [ServiceDll=%SystemRoot%\system32\sens.dll]	2005-06-25 16:46:58.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\SNMP	SNMP	%SystemRoot%\System32\snmp.exe	2005-06-25 16:46:58.000000 UTC		1424
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\SamSs	SamSs	%SystemRoot%\system32\lsass.exe	2005-06-25 16:46:58.000000 UTC		592
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\Schedule	Schedule	%SystemRoot%\System32\svchost.exe -k netsvcs  [ServiceDll=%SystemRoot%\system32\schedsvc.dll]	2005-06-25 16:46:58.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\Serial	Serial	System32\DRIVERS\serial.sys	2005-06-25 16:46:59.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\SharedAccess	SharedAccess	%SystemRoot%\System32\svchost.exe -k netsvcs  [ServiceDll=%SystemRoot%\System32\ipnathlp.dll]	2005-06-25 16:46:58.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\ShellHWDetection	ShellHWDetection	%SystemRoot%\System32\svchost.exe -k netsvcs  [ServiceDll=%SystemRoot%\System32\shsvcs.dll]	2005-06-25 16:46:58.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\SimpTcp	SimpTcp	%SystemRoot%\System32\tcpsvcs.exe	2005-06-25 16:46:58.000000 UTC		1400
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\Spooler	Spooler	%SystemRoot%\system32\spoolsv.exe	2005-06-25 16:46:58.000000 UTC		1224
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\Tcpip	Tcpip	System32\DRIVERS\tcpip.sys	2005-06-25 16:46:58.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\Teefer	Teefer	\SystemRoot\SYSTEM32\Drivers\Teefer.sys	2005-06-25 16:46:58.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\TermDD	TermDD	System32\DRIVERS\termdd.sys	2005-06-25 16:46:58.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\Themes	Themes	%SystemRoot%\System32\svchost.exe -k netsvcs  [ServiceDll=%SystemRoot%\System32\shsvcs.dll]	2005-06-25 16:46:58.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\TrkWks	TrkWks	%SystemRoot%\system32\svchost.exe -k netsvcs  [ServiceDll=%SystemRoot%\system32\trkwks.dll]	2005-06-25 16:46:58.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\VgaSave	VgaSave	\SystemRoot\System32\drivers\vga.sys	2005-06-25 16:46:58.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\W32Time	W32Time	%SystemRoot%\System32\svchost.exe -k netsvcs  [ServiceDll=C:\WINDOWS\System32\w32time.dll]	2005-06-25 16:46:58.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\WS2IFSL	WS2IFSL	\SystemRoot\System32\drivers\ws2ifsl.sys	2005-06-25 16:46:58.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\WZCSVC	WZCSVC	%SystemRoot%\System32\svchost.exe -k netsvcs  [ServiceDll=%SystemRoot%\System32\wzcsvc.dll]	2005-06-25 16:46:58.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\WebClient	WebClient	%SystemRoot%\System32\svchost.exe -k LocalService  [ServiceDll=%SystemRoot%\System32\webclnt.dll]	2005-06-25 16:46:58.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\agp440	agp440	System32\DRIVERS\agp440.sys	2005-06-25 16:46:59.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\atapi	atapi	System32\DRIVERS\atapi.sys	2005-06-25 16:46:59.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\helpsvc	helpsvc	%SystemRoot%\System32\svchost.exe -k netsvcs  [ServiceDll=%WINDIR%\PCHealth\HelpCtr\Binaries\pchsvc.dll]	2005-06-25 16:46:58.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\i8042prt	i8042prt	System32\DRIVERS\i8042prt.sys	2005-06-25 16:46:59.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\isapnp	isapnp	System32\DRIVERS\isapnp.sys	2005-06-25 16:46:59.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\kbdhid	kbdhid	system32\DRIVERS\kbdhid.sys	2005-06-25 16:47:28.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\lanmanserver	lanmanserver	%SystemRoot%\System32\svchost.exe -k netsvcs  [ServiceDll=%SystemRoot%\System32\srvsvc.dll]	2005-06-25 16:46:58.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\lanmanworkstation	lanmanworkstation	%SystemRoot%\System32\svchost.exe -k netsvcs  [ServiceDll=%SystemRoot%\System32\wkssvc.dll]	2005-06-25 16:46:58.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\omci	omci	System32\DRIVERS\omci.sys	2005-06-25 16:46:58.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\redbook	redbook	System32\DRIVERS\redbook.sys	2005-06-25 16:47:28.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\seclogon	seclogon	%SystemRoot%\System32\svchost.exe -k netsvcs  [ServiceDll=%SystemRoot%\System32\seclogon.dll]	2005-06-25 16:46:58.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\sr	sr	System32\DRIVERS\sr.sys	2005-06-25 16:46:58.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\srservice	srservice	%SystemRoot%\System32\svchost.exe -k netsvcs  [ServiceDll=C:\WINDOWS\System32\srsvc.dll]	2005-06-25 16:46:58.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\stisvc	stisvc	%SystemRoot%\System32\svchost.exe -k imgsvc  [ServiceDll=%SystemRoot%\system32\wiaservc.dll]	2005-06-25 16:46:58.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\wg3n	wg3n	\SystemRoot\SYSTEM32\Drivers\wg3n.sys	2005-06-25 16:46:58.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\wg4n	wg4n	\SystemRoot\SYSTEM32\Drivers\wg4n.sys	2005-06-25 16:46:58.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\wg5n	wg5n	\SystemRoot\SYSTEM32\Drivers\wg5n.sys	2005-06-25 16:46:58.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\wg6n	wg6n	\SystemRoot\SYSTEM32\Drivers\wg6n.sys	2005-06-25 16:46:58.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\winmgmt	winmgmt	%systemroot%\system32\svchost.exe -k netsvcs  [ServiceDll=%SystemRoot%\system32\wbem\WMIsvc.dll]	2005-06-25 16:46:58.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\wpsdrvnt	wpsdrvnt	\??\C:\WINDOWS\System32\drivers\wpsdrvnt.sys	2005-06-25 16:46:58.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\wscsvc	wscsvc	%SystemRoot%\System32\svchost.exe -k netsvcs  [ServiceDll=%SYSTEMROOT%\system32\wscsvc.dll]	2005-06-25 16:46:58.000000 UTC		
+INFO	Service	T1543.003	WINDOWS/system32/config/system	ControlSet001\Services\wuauserv	wuauserv	%SystemRoot%\system32\svchost.exe -k netsvcs  [ServiceDll=C:\WINDOWS\System32\wuauserv.dll]	2005-06-25 16:46:58.000000 UTC		
+INFO	SharedTaskScheduler	T1546	WINDOWS/system32/config/software	Microsoft\Windows\CurrentVersion\Explorer\SharedTaskScheduler	{438755C2-A8BA-11D1-B96B-00A0C90312E1}	Browseui preloader	2004-05-05 03:24:10.000000 UTC		
+INFO	SharedTaskScheduler	T1546	WINDOWS/system32/config/software	Microsoft\Windows\CurrentVersion\Explorer\SharedTaskScheduler	{8C7461EF-2B13-11d2-BE35-3078302C2030}	Component Categories cache daemon	2004-05-05 03:24:10.000000 UTC		
+INFO	ShellExecuteHook	T1546	WINDOWS/system32/config/software	Microsoft\Windows\CurrentVersion\Explorer\ShellExecuteHooks	{AEB6717E-7E19-11d0-97EE-00C04FD91972}		2005-03-17 15:22:35.000000 UTC		
+INFO	ShellServiceObject	T1546	WINDOWS/system32/config/software	Microsoft\Windows\CurrentVersion\ShellServiceObjectDelayLoad	CDBurn	{fbeb8a05-beee-4442-804e-409d6c4515e9}	2005-03-18 22:22:21.000000 UTC		
+INFO	ShellServiceObject	T1546	WINDOWS/system32/config/software	Microsoft\Windows\CurrentVersion\ShellServiceObjectDelayLoad	PostBootReminder	{7849596a-48ea-486e-8937-a2a3009f31a9}	2005-03-18 22:22:21.000000 UTC		
+INFO	ShellServiceObject	T1546	WINDOWS/system32/config/software	Microsoft\Windows\CurrentVersion\ShellServiceObjectDelayLoad	SysTray	{35CEC8A3-2BE6-11D2-8773-92E220524153}	2005-03-18 22:22:21.000000 UTC		
+INFO	ShellServiceObject	T1546	WINDOWS/system32/config/software	Microsoft\Windows\CurrentVersion\ShellServiceObjectDelayLoad	UPnPMonitor	{e57ce738-33e8-4c51-8354-bb4de9d215d1}	2005-03-18 22:22:21.000000 UTC		
+INFO	ShellServiceObject	T1546	WINDOWS/system32/config/software	Microsoft\Windows\CurrentVersion\ShellServiceObjectDelayLoad	WebCheck	{E6FB5E20-DE35-11CF-9C87-00AA005127ED}	2005-03-18 22:22:21.000000 UTC		
+INFO	TimeProvider	T1547.003	WINDOWS/system32/config/system	ControlSet001\Services\W32Time\TimeProviders\NtpClient	NtpClient	C:\WINDOWS\System32\w32time.dll	2005-06-03 22:32:40.000000 UTC		
+INFO	TimeProvider	T1547.003	WINDOWS/system32/config/system	ControlSet001\Services\W32Time\TimeProviders\NtpServer	NtpServer	C:\WINDOWS\System32\w32time.dll	2004-05-05 03:24:05.000000 UTC		
+INFO	WindowsLoadRun	T1547.004	Documents and Settings/LocalService/NTUSER.DAT	Software\Microsoft\Windows NT\CurrentVersion\Windows	load		2005-06-25 16:47:55.000000 UTC		
+INFO	WindowsLoadRun	T1547.004	Documents and Settings/NetworkService/NTUSER.DAT	Software\Microsoft\Windows NT\CurrentVersion\Windows	load		2005-06-25 16:47:55.000000 UTC		
+INFO	WindowsLoadRun	T1547.004	Documents and Settings/Sarah/NTUSER.DAT	Software\Microsoft\Windows NT\CurrentVersion\Windows	load		2005-06-25 16:48:14.000000 UTC		
+INFO	WindowsLoadRun	T1547.004	WINDOWS/system32/config/default	Software\Microsoft\Windows NT\CurrentVersion\Windows	load		2005-06-25 16:47:55.000000 UTC		
+INFO	Winlogon	T1547.004	WINDOWS/system32/config/software	Microsoft\Windows NT\CurrentVersion\Winlogon	Shell	Explorer.exe	2005-06-25 16:47:32.000000 UTC		1812
+INFO	Winlogon	T1547.004	WINDOWS/system32/config/software	Microsoft\Windows NT\CurrentVersion\Winlogon	System		2005-06-25 16:47:32.000000 UTC		
+INFO	Winlogon	T1547.004	WINDOWS/system32/config/software	Microsoft\Windows NT\CurrentVersion\Winlogon	UIHost	logonui.exe	2005-06-25 16:47:32.000000 UTC		
+INFO	Winlogon	T1547.004	WINDOWS/system32/config/software	Microsoft\Windows NT\CurrentVersion\Winlogon	Userinit	C:\WINDOWS\system32\userinit.exe,	2005-06-25 16:47:32.000000 UTC		
+INFO	Winlogon	T1547.004	WINDOWS/system32/config/software	Microsoft\Windows NT\CurrentVersion\Winlogon	VmApplet	rundll32 shell32,Control_RunDLL "sysdm.cpl"	2005-06-25 16:47:32.000000 UTC		
+INFO	WinlogonNotify	T1547.004	WINDOWS/system32/config/software	Microsoft\Windows NT\CurrentVersion\Winlogon\Notify\ScCertProp	ScCertProp	wlnotify.dll	2004-05-04 23:09:50.000000 UTC		
+INFO	WinlogonNotify	T1547.004	WINDOWS/system32/config/software	Microsoft\Windows NT\CurrentVersion\Winlogon\Notify\Schedule	Schedule	wlnotify.dll	2004-05-05 03:23:50.000000 UTC		
+INFO	WinlogonNotify	T1547.004	WINDOWS/system32/config/software	Microsoft\Windows NT\CurrentVersion\Winlogon\Notify\SensLogn	SensLogn	WlNotify.dll	2004-05-04 23:09:50.000000 UTC		
+INFO	WinlogonNotify	T1547.004	WINDOWS/system32/config/software	Microsoft\Windows NT\CurrentVersion\Winlogon\Notify\crypt32chain	crypt32chain	crypt32.dll	2004-05-04 23:09:50.000000 UTC		
+INFO	WinlogonNotify	T1547.004	WINDOWS/system32/config/software	Microsoft\Windows NT\CurrentVersion\Winlogon\Notify\cryptnet	cryptnet	cryptnet.dll	2004-05-04 23:09:50.000000 UTC		
+INFO	WinlogonNotify	T1547.004	WINDOWS/system32/config/software	Microsoft\Windows NT\CurrentVersion\Winlogon\Notify\cscdll	cscdll	cscdll.dll	2004-05-04 23:09:50.000000 UTC		
+INFO	WinlogonNotify	T1547.004	WINDOWS/system32/config/software	Microsoft\Windows NT\CurrentVersion\Winlogon\Notify\sclgntfy	sclgntfy	sclgntfy.dll	2004-05-05 03:25:40.000000 UTC		
+INFO	WinlogonNotify	T1547.004	WINDOWS/system32/config/software	Microsoft\Windows NT\CurrentVersion\Winlogon\Notify\termsrv	termsrv	wlnotify.dll	2004-05-05 03:20:19.000000 UTC		
+INFO	WinlogonNotify	T1547.004	WINDOWS/system32/config/software	Microsoft\Windows NT\CurrentVersion\Winlogon\Notify\wlballoon	wlballoon	wlnotify.dll	2004-05-04 23:09:50.000000 UTC		
