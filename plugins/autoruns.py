@@ -89,6 +89,8 @@ LOCATIONS: List[tuple] = [
      ("BootExecute", "SetupExecute", "PlatformExecute", "Execute", "S0InitialCommand"), False),
     ("system", "LSA", "T1547.002", r"{CCS}\Control\Lsa", "names",
      ("Authentication Packages", "Notification Packages", "Security Packages"), False),
+    ("system", "LSA-OSConfig", "T1547.002", r"{CCS}\Control\Lsa\OSConfig", "names", ("Security Packages",), False),
+    ("system", "AppCertDLLs", "T1546.009", r"{CCS}\Control\Session Manager\AppCertDlls", "all", (), False),
     ("system", "SecurityProviders", "T1547.005", r"{CCS}\Control\SecurityProviders", "names", ("SecurityProviders",), False),
     ("system", "PrintMonitor", "T1547.010", r"{CCS}\Control\Print\Monitors", "sub", ("Driver",), False),
     ("system", "TerminalServerWds", "T1547", r"{CCS}\Control\Terminal Server\Wds\rdpwd", "names", ("StartupPrograms",), False),
@@ -127,8 +129,16 @@ KNOWN_LSA_NOTIFY = {"scecli", "rassfm", "kdcsvc", "cryptsvc", "wdigest"}
 KNOWN_LSA_SECURITY = {"kerberos", "msv1_0", "schannel", "wdigest", "tspkg", "pku2u", "cloudap", "negoexts", "", '""'}
 KNOWN_NOTIFY_DLLS = {"wlnotify.dll", "crypt32.dll", "cryptnet.dll", "cscdll.dll", "sclgntfy.dll",
                      "dimsntfy.dll", "igfxsrvc.dll", "wzcdlg.dll"}
+# Windows 10/11 default VmApplet is "SystemPropertiesPerformance.exe /pagefile"
+KNOWN_VMAPPLET = re.compile(r'^"?(?:[a-z]:\\windows\\system32\\)?systempropertiesperformance\.exe"?\s+/pagefile$')
+# Per-user vendor auto-starts that live under %LOCALAPPDATA% by design.  Matching is
+# exact (user profile + vendor path + exe name) so a dropper in a look-alike folder is still flagged.
+RE_KNOWN_USER_APPS = re.compile(
+    r'^"?[a-z]:\\users\\[^\\]+\\appdata\\local\\microsoft\\'
+    r'(?:onedrive\\onedrive\.exe|onedrive\\\d[\d.]*\\filesyncconfig\.exe|teams\\update\.exe)"?'
+    r'(?:\s+/[a-z]+)*\s*$', re.I)
 KNOWN_IFEO_DEBUGGER_OK = ("vsjitdebugger.exe", "ntsd -d", "drwtsn32")
-HIGH_FLAGS = {"ENCODED", "URL", "MASQUERADE", "WINLOGON_TAMPER", "LSA_UNKNOWN", "IFEO_DEBUGGER",
+HIGH_FLAGS = {"APPCERT", "ENCODED", "URL", "MASQUERADE", "WINLOGON_TAMPER", "LSA_UNKNOWN", "IFEO_DEBUGGER",
               "APPINIT", "DOUBLE_EXT", "BOOTEXEC_TAMPER", "SILENTEXIT", "EXE_HIJACK", "TEMP_PATH+SCRIPT"}
 MED_FLAGS = {"NOTIFY_DLL", "TEMP_PATH", "SCRIPT_HOST", "UNQUOTED_PATH", "TERMSRV_INIT", "LOGON_SCRIPT", "CMD_AUTORUN"}
 
@@ -173,7 +183,8 @@ def assess(category: str, name: str, data: str, extra: str = "") -> List[str]:
                 r'(?:[a-z]:)?[\\a-z0-9_ ]*\\system32\\userinit\.exe,?|userinit\.exe,?', low.strip()):
             flags.append("WINLOGON_TAMPER")
         elif n in ("taskman", "appsetup", "vmapplet", "ginadll") and d and \
-                not (n == "vmapplet" and "sysdm.cpl" in low) and not (n == "ginadll" and low == "msgina.dll"):
+                not (n == "vmapplet" and ("sysdm.cpl" in low or KNOWN_VMAPPLET.match(low))) and \
+                not (n == "ginadll" and low == "msgina.dll"):
             flags.append("WINLOGON_TAMPER")
     if category == "WinlogonNotify" and d:
         nb = basename(d)
@@ -188,7 +199,9 @@ def assess(category: str, name: str, data: str, extra: str = "") -> List[str]:
                 flags.append("BOOTEXEC_TAMPER")
         elif d.strip():
             flags.append("BOOTEXEC_TAMPER")
-    if category == "LSA":
+    if category == "AppCertDLLs" and d:
+        flags.append("APPCERT")
+    if category in ("LSA", "LSA-OSConfig"):
         items = [x.strip().lower() for x in re.split(r"[\x00\n,]", d) if x.strip()]
         known = {"authentication packages": KNOWN_LSA_AUTH, "notification packages": KNOWN_LSA_NOTIFY,
                  "security packages": KNOWN_LSA_SECURITY}.get(name.lower(), set())
@@ -213,6 +226,8 @@ def assess(category: str, name: str, data: str, extra: str = "") -> List[str]:
     if RE_DOUBLE_EXT.search(full):
         flags.append("DOUBLE_EXT")
     tmp = bool(RE_USER_WRITABLE.search("\\" + full.replace("/", "\\").lstrip("\\")))
+    if tmp and RE_KNOWN_USER_APPS.match(d) and category in ("Run", "RunOnce"):
+        tmp = False
     scr = bool(RE_SCRIPT_HOST.search(full))
     if tmp and scr:
         flags.append("TEMP_PATH+SCRIPT")
@@ -480,7 +495,7 @@ class Autoruns(interfaces.plugins.PluginInterface):
                     if only_susp and sc == "INFO":
                         continue
                     rows.append((sc, category, mitre, hn, key, name, shown, lw, flags,
-                                 self._pids_for(running, cmd) if category != "LSA" else ""))
+                                 self._pids_for(running, cmd) if category not in ("LSA", "LSA-OSConfig") else ""))
             except (exceptions.InvalidAddressException, registry_layer.RegistryException) as exc:
                 vollog.debug("hive %s: %s", hname, exc)
         order = {"HIGH": 0, "MEDIUM": 1, "INFO": 2}
