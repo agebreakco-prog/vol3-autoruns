@@ -72,4 +72,4 @@ Real output: `docs/sample-output.txt` (Windows XP) and `docs/sample-output-win11
 ## License
 
 Volatility Software License 1.0 (same as Volatility 3), so it can be merged upstream as is.
-Copyright 2026 Mick Paja. Written with AI assistance (disclosed in the contest write-up).
+Copyright 2026 Mick Paja. Created by AI (Claude, by Anthropic) at Mick Paja's direction.
